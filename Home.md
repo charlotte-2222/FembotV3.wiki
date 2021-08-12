@@ -14,5 +14,3 @@ _Fembot's features include:_
 
 
 <h3 align='center'>While this project started out at the behest of a request & to summarize - a joke; this has become a passion project in a sense, I enjoy using it to learn python and the Discord API. I'm able to bring most of my ideas to fruition through various means using this bot.</h3>
-
-<h4 align = 'right'>Thanks! Please read on as more content is added. <br>-Charlotte</h4>
