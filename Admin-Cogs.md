@@ -8,7 +8,6 @@ Easily one of the most important set of commands for any server, the admin comma
 <br>This command allows a user with `@commands.has_guild_permissions(kick_members=True)` level permissions to then edit another member's nickname.
 <br>Context is as follows:<br>
 `^nickname <member> [nick]`
-<br>
 * purge command <br>
 This command is an incredibly simple and straightforward way of allowing an admin to clear a text chat. <br>
 `^purge 16`
