@@ -3,7 +3,7 @@ In this wiki I will be providing some detail on the project, and offering additi
 <br><img src="https://i.imgur.com/iNoHx48.png" alt="fembotPFP" width="200px" height="200px"></h1>
 <h4 align='center'> Fembot is a multipurpose Discord server bot written in Python and utilizing the Discord.py library written by the wonderful people over at the <a href = 'https://discord.gg/dpy'> Discord.py server. </a><hr>
 
-<h3>Fembot will hereby be archived and now longer be supported via future updates! Much of the deprecated APIs and other tidbits of code have been removed or otherwise documented; use at your own risk. I'm thankful to the users who requested and supported this project, it taught me a lot - but now it's time to do something real in the world 👍 
+<h3>Fembot will hereby be archived and no longer be supported via future updates! Much of the deprecated APIs and other tidbits of code have been removed or otherwise documented; use at your own risk. I'm thankful to the users who requested and supported this project, it taught me a lot - but now it's time to do something real in the world 👍 
 </h3>
 
 _Fembot's features include:_
