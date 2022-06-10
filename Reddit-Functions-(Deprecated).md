@@ -1,9 +1,10 @@
-<h1><a href="https://github.com/charlotte-2222/FembotV3/blob/main/cogs/reddit.py">Reddit Commands</a></h1>
+<h1><a href="https://github.com/charlotte-2222/FembotV3/blob/main/cogs/reddit.py">Reddit Commands<br>Now Deprecated!</a></h1>
 
 <p>
 This category of commands utilizes <a href="https://praw.readthedocs.io/en/stable/">The Python Reddit API Wrapper</a>. While APRAW would be more optimal in this situation, given that the bot is Asynchronous:
 
-* I can't be fucked
+* ~~I can't be fucked~~ 
+    * For longevity purposes, it would've been better to use AsyncPraw, but again - see below. 
 * The bot isn't utilized nearly enough to necessitate that.
 
 That said:
